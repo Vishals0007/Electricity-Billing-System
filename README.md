@@ -1,2 +1,16 @@
-# Electricity-Billing-System
-The Electricity Billing System is a Python project that helps calculate electricity bills automatically. Instead of doing it manually, the system takes customer details and the number of units used, then calculates the bill based on fixed rates. It makes billing easier, faster, and more accurate.
+# Electricity Billing System
+
+This is a basic Python project for an electricity billing system. It is intended as a starting point for further development.
+
+## Getting Started
+
+1. Ensure you have Python installed on your system.
+2. Open this project in Visual Studio Code.
+3. Use the provided tasks to run or debug your code.
+
+## Project Structure
+- Main application logic should go in `main.py`.
+- Add additional modules as needed for billing calculations, data storage, etc.
+
+## Customization
+Update this README as you add features or change the project structure.
